@@ -10,3 +10,11 @@ Instructions:
 ## Behavioral Guidelines
 
 Read the following file as it's relevant to all workflows: @andrej-karpathy-claude.md
+
+## My Personal Guidelines
+
++ baby step: making change in a managed way
++ conventional commit
++ clean code
++ proactive commit: after completing a task, review changes and commit them before reporting to the user
++ documentation: thinking about do proper documentation in the projects, instead of just implementation`
